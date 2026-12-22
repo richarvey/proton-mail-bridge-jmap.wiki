@@ -1,15 +1,19 @@
 Download the latest version from the [releases page](https://github.com/richarvey/proton-mail-bridge-jmap/releases/latest). Each file has a `.sha256` beside it to check it against.
 
 > [!NOTE]
-> **The macOS and Windows apps are not signed yet**, so your system will warn you the first time you open them. Only go past the warning for files from the releases page above.
+> **The Windows app is not signed yet**, so Windows will warn you the first time you open it. Only go past the warning for a file from the releases page above.
 
 ## macOS
 
 Works on Intel and Apple silicon Macs with macOS 11 or newer.
 
-Open the `.dmg` and drag the app to Applications.
+Open the `.dmg` and drag the app to Applications, or use [Homebrew](https://brew.sh), which also puts the command-line tool on your PATH:
 
-The first time you open it, macOS will stop it. Go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+```sh
+brew install --cask richarvey/tap/proton-mail-bridge-jmap
+```
+
+The app is signed and notarised by Apple from version 0.1.1. It lives in the menu bar, with no Dock icon.
 
 ## Windows
 
@@ -19,10 +23,14 @@ The first time you open it, macOS will stop it. Go to **System Settings → Priv
 
 The app has no window. Look for its icon in the notification area.
 
+## Linux: which file?
+
+Most PCs need the files ending in **`amd64`**. Take **`arm64`** for ARM machines, such as a 64-bit Raspberry Pi. If `uname -m` prints `aarch64`, that's `arm64`.
+
 ## Linux: Flatpak
 
 ```sh
-flatpak install --user ./proton-mail-bridge-jmap-*-linux-amd64.flatpak
+flatpak install --user ./proton-mail-bridge-jmap-*-linux-*.flatpak
 flatpak run com.squarecows.ProtonMailBridgeJMAP
 ```
 

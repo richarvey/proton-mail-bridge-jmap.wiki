@@ -5,6 +5,7 @@
 | | App | Data |
 |---|---|---|
 | macOS (DMG) | Move it from Applications to the Bin | `~/Library/Application Support/proton-mail-bridge-jmap` |
+| macOS (Homebrew) | `brew uninstall --cask --zap proton-mail-bridge-jmap` | Removed by `--zap` |
 | Windows | Delete the unzipped folder | `%APPDATA%\proton-mail-bridge-jmap` |
 | Linux (Flatpak) | `flatpak uninstall --delete-data com.squarecows.ProtonMailBridgeJMAP` | Removed by `--delete-data` |
 | Linux (tarball) | Delete the two programs | `~/.local/share/proton-mail-bridge-jmap` |

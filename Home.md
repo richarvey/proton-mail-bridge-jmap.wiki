@@ -15,7 +15,7 @@ proton-mail-bridge-jmap lets mail apps that speak [JMAP](https://jmap.io) use yo
 
 | Page | What it covers |
 |---|---|
-| [Installing](Installing) | Downloads, Flatpak and first-run warnings |
+| [Installing](Installing) | Downloads, Homebrew, Flatpak and first-run warnings |
 | [Desktop app](Desktop-app) | The tray menu, starting at login, where things are kept |
 | [Dashboard](Dashboard) | Adding accounts, tokens, the password, human verification |
 | [Connect a mail app](Connect-a-mail-app) | Certificates, aerc, Flectar Mail and others |
